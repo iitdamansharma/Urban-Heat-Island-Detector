@@ -50,7 +50,7 @@ sudo apt-get install libgdal-dev
 **Important:** Before running streamlit run app.py, make sure to add `SM_FRAMEWORK` as an environment variable:
 
 ```
-git clone https://github.com/Harsh-Anand-Singh/UHI-Detection-using-satellite-imagery-and-Deep-Learning
+git clone https://github.com/iitdamansharma/Urban-Heat-Island-Detector
 cd uhi_detector/
 pip install -r requirements.txt
 
