@@ -66,7 +66,7 @@ https://github.com/yotkadata/uhi_detector/assets/7913590/5fdcdc30-6a7e-40ee-885c
 
 More **segmentation examples**:
 
-https://github.com/yotkadata/uhi_detector/assets/7913590/d9c9ab9f-3075-4d52-937e-9dc3b87bbdc7
+https://github.com/iitdamansharma/Urban-Heat-Island-Detector
 
 Here some **image examples** from the project, all except the building footprints calculated from Landsat 8 satellite imagery:
 
